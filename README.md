@@ -1108,4 +1108,4 @@ The Tata Play Subscriber Retention & Support Copilot brings together data engine
 - Policy retrieval evaluation.
 - Validated retention briefs.
 
-**The project demonstrates an end-to-end Subscriber Retention & Support Copilot using synthetic data and offline AI components.
+**The project demonstrates an end-to-end Subscriber Retention & Support Copilot using synthetic data and offline AI components.**
