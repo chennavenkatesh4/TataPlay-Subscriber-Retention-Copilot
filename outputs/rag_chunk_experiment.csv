@@ -1,0 +1,3 @@
+chunk_size,overlap,total_chunks,top1_correct,top3_correct,answerable_questions
+400,60,13,11,11,12
+200,30,25,10,11,12
